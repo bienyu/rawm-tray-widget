@@ -1,0 +1,7 @@
+# Dependency runtime (Python 3.14 x64, Windows)
+hidapi==0.16.0
+pystray==0.19.5
+Pillow==13.0.0
+
+# Dependency build exe (opsional, hanya untuk build.bat):
+# pyinstaller==6.22.3
